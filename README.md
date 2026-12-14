@@ -1,5 +1,4 @@
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/8b852ed1-64cd-44ad-a00a-8951ef5820fb" />## Hi there 👋 Charly
-
+## Hi there 👋 Charly
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@gordacq) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@gordacq) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@gordacq) 
